@@ -1,0 +1,20 @@
+.carousel-item img {
+  filter: brightness(60%); /* darkens the image */
+  height: 100vh; /* optional: makes full screen */
+  object-fit: cover;
+}
+
+.carousel-caption {
+  z-index: 2;
+}
+
+.carousel-item::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* overlay for better text contrast */
+  z-index: 1;
+}
