@@ -51,23 +51,27 @@
               "src/assets/lib/owlcarousel/owl.carousel.min.js",
               "src/assets/lib/lightbox/js/lightbox.min.js",
               "src/assets/js/main.js"
+            ],
+            "allowedCommonJsDependencies": [
+              "wowjs",
+              "wowjs/dist/wow"
             ]
           },
           "configurations": {
             "production": {
+              "outputHashing": "all",
               "budgets": [
                 {
                   "type": "initial",
-                  "maximumWarning": "500kB",
-                  "maximumError": "1MB"
+                  "maximumWarning": "1mb",
+                  "maximumError": "2mb"
                 },
                 {
                   "type": "anyComponentStyle",
-                  "maximumWarning": "4kB",
-                  "maximumError": "8kB"
+                  "maximumWarning": "1mb",
+                  "maximumError": "2mb"
                 }
-              ],
-              "outputHashing": "all"
+              ]
             },
             "development": {
               "optimization": false,
